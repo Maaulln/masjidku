@@ -14,7 +14,7 @@ const containerVariants = {
 
 const itemVariants = {
   hidden: { opacity: 0, y: 24 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" as const } },
 }
 
 const TRUST_BADGES = [
@@ -96,7 +96,7 @@ export function HeroSection() {
           className="w-full md:w-72 flex-shrink-0"
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
+          transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" as const }}
         >
           <div className="bg-white rounded-2xl p-5 shadow-2xl shadow-amber-200/60 border border-amber-100">
             <div className="flex gap-1.5 mb-4">
